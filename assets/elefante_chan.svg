@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="64" height="64" xmlns="http://www.w3.org/2000/svg">
+  <!-- Elefante-chan (Elephant Girl) - Tank Enemy -->
+  <defs>
+    <radialGradient id="elephantGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#C0C0C0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#808080;stop-opacity:1" />
+    </radialGradient>
+    <radialGradient id="earGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#FFB6C1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FF69B4;stop-opacity:1" />
+    </radialGradient>
+  </defs>
+
+  <!-- Main body -->
+  <ellipse cx="32" cy="40" rx="22" ry="18" fill="url(#elephantGradient)" stroke="#696969" stroke-width="2"/>
+
+  <!-- Head -->
+  <circle cx="32" cy="25" r="15" fill="#C0C0C0" stroke="#808080" stroke-width="1.5"/>
+
+  <!-- Large ears -->
+  <ellipse cx="18" cy="25" rx="8" ry="12" fill="url(#earGradient)" stroke="#808080" stroke-width="1"/>
+  <ellipse cx="46" cy="25" rx="8" ry="12" fill="url(#earGradient)" stroke="#808080" stroke-width="1"/>
+  <ellipse cx="18" cy="25" rx="5" ry="8" fill="#FFB6C1"/>
+  <ellipse cx="46" cy="25" rx="5" ry="8" fill="#FFB6C1"/>
+
+  <!-- Trunk -->
+  <path d="M32 32 Q35 38 30 42 Q28 45 32 48 Q36 45 34 42 Q30 38 32 32" fill="#C0C0C0" stroke="#808080" stroke-width="1.5"/>
+
+  <!-- Eyes -->
+  <circle cx="28" cy="22" r="4" fill="#000"/>
+  <circle cx="36" cy="22" r="4" fill="#000"/>
+  <circle cx="28" cy="21" r="2" fill="#FFFFFF"/>
+  <circle cx="36" cy="21" r="2" fill="#FFFFFF"/>
+
+  <!-- Cute eyelashes -->
+  <path d="M25 18 L27 16" stroke="#000" stroke-width="2" stroke-linecap="round"/>
+  <path d="M31 18 L33 16" stroke="#000" stroke-width="2" stroke-linecap="round"/>
+  <path d="M37 18 L39 16" stroke="#000" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Arms -->
+  <ellipse cx="16" cy="38" rx="7" ry="14" fill="#C0C0C0" stroke="#808080"/>
+  <ellipse cx="48" cy="38" rx="7" ry="14" fill="#C0C0C0" stroke="#808080"/>
+
+  <!-- Tusks -->
+  <ellipse cx="25" cy="30" rx="2" ry="6" fill="#FFFACD" stroke="#F0E68C"/>
+  <ellipse cx="39" cy="30" rx="2" ry="6" fill="#FFFACD" stroke="#F0E68C"/>
+
+  <!-- Hair accessory -->
+  <ellipse cx="32" cy="12" rx="8" ry="3" fill="#FFD700" stroke="#FFA500"/>
+  <circle cx="28" cy="12" r="2" fill="#FF69B4"/>
+  <circle cx="36" cy="12" r="2" fill="#FF69B4"/>
+
+  <!-- Golden anklets -->
+  <ellipse cx="16" cy="48" rx="4" ry="2" fill="#FFD700"/>
+  <ellipse cx="48" cy="48" rx="4" ry="2" fill="#FFD700"/>
+
+  <!-- Sparkle effects -->
+  <circle cx="50" cy="15" r="1.5" fill="#FFD700"/>
+  <circle cx="14" cy="18" r="1" fill="#FF69B4"/>
+
+  <!-- Text label -->
+  <text x="32" y="60" text-anchor="middle" font-family="Arial" font-size="6" fill="#808080">Elefante-chan</text>
+</svg>

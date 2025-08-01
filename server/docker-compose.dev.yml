@@ -1,0 +1,64 @@
+version: '3.8'
+
+# Development Docker Compose with live file updates and Redis
+# Use this for development when you want to see changes without rebuilding
+
+services:
+  # Main orchestrator server
+  vampscript-server:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8080:8080"
+    environment:
+      - NODE_ENV=development
+      - DOCKER_HOST=unix:///var/run/docker.sock
+      - GAME_ROOM_NETWORK=server_vampscript-network
+      - REDIS_HOST=redis
+      - REDIS_PORT=6379
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:rw  # Read-write access
+      - ./docker-server.js:/app/docker-server.js:ro  # Live file updates
+      - ./game-room.js:/app/game-room.js:ro
+      - ./test-redis.js:/app/test-redis.js:ro
+      - ./shared:/app/shared:ro
+      - room-data:/app/data
+    networks:
+      - vampscript-network
+    restart: unless-stopped
+    depends_on:
+      - redis
+    user: "0:0"  # Run as root for Docker access
+    command: ["node", "docker-server.js"]  # Direct command to avoid npm caching
+    healthcheck:
+      test: ["CMD", "node", "-e", "const WebSocket = require('ws'); const ws = new WebSocket('ws://localhost:8080'); ws.on('open', () => { ws.close(); process.exit(0); }); ws.on('error', () => process.exit(1));"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+  # Redis for shared state management
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis-data:/data
+    networks:
+      - vampscript-network
+    restart: unless-stopped
+    command: redis-server --appendonly yes --maxmemory 256mb --maxmemory-policy allkeys-lru
+
+networks:
+  vampscript-network:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.25.0.0/16
+
+volumes:
+  redis-data:
+    driver: local
+  room-data:
+    driver: local

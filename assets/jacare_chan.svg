@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="64" height="64" xmlns="http://www.w3.org/2000/svg">
+  <!-- Jacaré-chan (Alligator Girl) - Basic Enemy -->
+  <defs>
+    <radialGradient id="gatorGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#32CD32;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#228B22;stop-opacity:1" />
+    </radialGradient>
+    <pattern id="scalePattern" patternUnits="userSpaceOnUse" width="4" height="4">
+      <rect width="4" height="4" fill="#228B22"/>
+      <circle cx="2" cy="2" r="1" fill="#32CD32"/>
+    </pattern>
+  </defs>
+
+  <!-- Main body -->
+  <ellipse cx="32" cy="38" rx="20" ry="16" fill="url(#gatorGradient)" stroke="#006400" stroke-width="2"/>
+
+  <!-- Scale texture -->
+  <ellipse cx="32" cy="38" rx="18" ry="14" fill="url(#scalePattern)" opacity="0.3"/>
+
+  <!-- Head -->
+  <ellipse cx="32" cy="22" rx="14" ry="10" fill="#32CD32" stroke="#228B22" stroke-width="1.5"/>
+
+  <!-- Snout -->
+  <ellipse cx="32" cy="28" rx="10" ry="6" fill="#228B22"/>
+
+  <!-- Eyes -->
+  <circle cx="28" cy="18" r="3" fill="#FFFF00"/>
+  <circle cx="36" cy="18" r="3" fill="#FFFF00"/>
+  <circle cx="28" cy="18" r="1.5" fill="#000"/>
+  <circle cx="36" cy="18" r="1.5" fill="#000"/>
+
+  <!-- Teeth -->
+  <polygon points="27,25 29,30 31,25" fill="#FFFFFF"/>
+  <polygon points="33,25 35,30 37,25" fill="#FFFFFF"/>
+  <polygon points="25,26 26,29 27,26" fill="#FFFFFF"/>
+  <polygon points="37,26 38,29 39,26" fill="#FFFFFF"/>
+
+  <!-- Arms -->
+  <ellipse cx="18" cy="35" rx="6" ry="12" fill="#32CD32" stroke="#228B22"/>
+  <ellipse cx="46" cy="35" rx="6" ry="12" fill="#32CD32" stroke="#228B22"/>
+
+  <!-- Tail -->
+  <ellipse cx="32" cy="50" rx="8" ry="6" fill="#228B22"/>
+
+  <!-- Hair bow (anime style) -->
+  <polygon points="28,12 32,8 36,12 32,15" fill="#FF69B4"/>
+  <circle cx="32" cy="12" r="2" fill="#FF1493"/>
+
+  <!-- Sparkle effects -->
+  <circle cx="45" cy="20" r="1" fill="#FFFF00"/>
+  <circle cx="18" cy="28" r="1" fill="#32CD32"/>
+
+  <!-- Text label -->
+  <text x="32" y="60" text-anchor="middle" font-family="Arial" font-size="7" fill="#228B22">Jacaré-chan</text>
+</svg>

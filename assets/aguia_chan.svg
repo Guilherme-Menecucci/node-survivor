@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="64" height="64" xmlns="http://www.w3.org/2000/svg">
+  <!-- Águia-chan (Eagle Girl) - Player Character -->
+  <defs>
+    <radialGradient id="eagleGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4682B4;stop-opacity:1" />
+    </radialGradient>
+    <linearGradient id="wingGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#B0C4DE;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Main body -->
+  <circle cx="32" cy="35" r="18" fill="url(#eagleGradient)" stroke="#4682B4" stroke-width="2"/>
+
+  <!-- Wings -->
+  <ellipse cx="20" cy="32" rx="8" ry="15" fill="url(#wingGradient)" stroke="#696969" transform="rotate(-20 20 32)"/>
+  <ellipse cx="44" cy="32" rx="8" ry="15" fill="url(#wingGradient)" stroke="#696969" transform="rotate(20 44 32)"/>
+
+  <!-- Head -->
+  <circle cx="32" cy="20" r="12" fill="#FFE4E1" stroke="#4682B4" stroke-width="1.5"/>
+
+  <!-- Eyes -->
+  <circle cx="28" cy="18" r="3" fill="#FFD700"/>
+  <circle cx="36" cy="18" r="3" fill="#FFD700"/>
+  <circle cx="28" cy="18" r="1.5" fill="#000"/>
+  <circle cx="36" cy="18" r="1.5" fill="#000"/>
+
+  <!-- Beak -->
+  <polygon points="32,22 30,25 34,25" fill="#FFA500"/>
+
+  <!-- Hair/feathers -->
+  <path d="M25 12 Q32 8 39 12" stroke="#4682B4" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+  <!-- Wing details -->
+  <path d="M16 28 Q20 32 16 38" stroke="#4682B4" stroke-width="2" fill="none"/>
+  <path d="M48 28 Q44 32 48 38" stroke="#4682B4" stroke-width="2" fill="none"/>
+
+  <!-- Sparkle effects -->
+  <circle cx="45" cy="15" r="1" fill="#FFD700"/>
+  <circle cx="19" cy="25" r="1" fill="#FFD700"/>
+  <circle cx="50" cy="40" r="1.5" fill="#87CEEB"/>
+
+  <!-- Text label -->
+  <text x="32" y="58" text-anchor="middle" font-family="Arial" font-size="8" fill="#4682B4">Águia-chan</text>
+</svg>

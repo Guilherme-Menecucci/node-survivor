@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="64" height="64" xmlns="http://www.w3.org/2000/svg">
+  <!-- Cobra-chan (Snake Girl) - Elite Enemy -->
+  <defs>
+    <radialGradient id="snakeGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#32CD32;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#228B22;stop-opacity:1" />
+    </radialGradient>
+    <pattern id="snakeScale" patternUnits="userSpaceOnUse" width="3" height="3">
+      <rect width="3" height="3" fill="#228B22"/>
+      <circle cx="1.5" cy="1.5" r="1" fill="#9ACD32"/>
+    </pattern>
+  </defs>
+
+  <!-- Snake body (curved) -->
+  <path d="M32 50 Q20 45 25 35 Q35 25 20 20 Q30 15 35 25 Q25 35 40 40 Q30 45 32 50"
+        fill="url(#snakeGradient)" stroke="#228B22" stroke-width="2"/>
+
+  <!-- Scale pattern overlay -->
+  <path d="M32 50 Q20 45 25 35 Q35 25 20 20 Q30 15 35 25 Q25 35 40 40 Q30 45 32 50"
+        fill="url(#snakeScale)" opacity="0.4"/>
+
+  <!-- Head -->
+  <ellipse cx="32" cy="20" rx="10" ry="8" fill="#32CD32" stroke="#228B22" stroke-width="1.5"/>
+
+  <!-- Eyes -->
+  <circle cx="28" cy="18" r="3" fill="#FF0000"/>
+  <circle cx="36" cy="18" r="3" fill="#FF0000"/>
+  <ellipse cx="28" cy="18" rx="1" ry="2" fill="#000"/>
+  <ellipse cx="36" cy="18" rx="1" ry="2" fill="#000"/>
+
+  <!-- Forked tongue -->
+  <path d="M32 24 L32 28 M30 28 L29 30 M34 28 L35 30" stroke="#FF1493" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+  <!-- Hair with snake-like accessories -->
+  <path d="M25 12 Q32 8 39 12 Q35 10 32 14 Q29 10 25 12" fill="#228B22"/>
+  <circle cx="30" cy="10" r="2" fill="#FFD700"/>
+  <circle cx="34" cy="10" r="2" fill="#FFD700"/>
+
+  <!-- Fangs -->
+  <polygon points="29,22 30,26 31,22" fill="#FFFFFF"/>
+  <polygon points="33,22 34,26 35,22" fill="#FFFFFF"/>
+
+  <!-- Arms -->
+  <ellipse cx="22" cy="28" rx="4" ry="8" fill="#32CD32" stroke="#228B22" transform="rotate(-20 22 28)"/>
+  <ellipse cx="42" cy="28" rx="4" ry="8" fill="#32CD32" stroke="#228B22" transform="rotate(20 42 28)"/>
+
+  <!-- Scale details on body -->
+  <path d="M28 30 Q32 28 36 30" stroke="#9ACD32" stroke-width="1" fill="none"/>
+  <path d="M26 35 Q32 33 38 35" stroke="#9ACD32" stroke-width="1" fill="none"/>
+  <path d="M24 40 Q32 38 40 40" stroke="#9ACD32" stroke-width="1" fill="none"/>
+
+  <!-- Hypnotic charm accessory -->
+  <circle cx="32" cy="12" r="3" fill="#FFD700" stroke="#FFA500"/>
+  <circle cx="32" cy="12" r="2" fill="#FF1493"/>
+  <circle cx="32" cy="12" r="1" fill="#FFFFFF"/>
+
+  <!-- Venom effects -->
+  <circle cx="45" cy="25" r="1" fill="#9ACD32" opacity="0.7"/>
+  <circle cx="48" cy="30" r="1.5" fill="#32CD32" opacity="0.6"/>
+  <circle cx="46" cy="35" r="1" fill="#228B22" opacity="0.8"/>
+
+  <!-- Text label -->
+  <text x="32" y="60" text-anchor="middle" font-family="Arial" font-size="7" fill="#228B22">Cobra-chan</text>
+</svg>

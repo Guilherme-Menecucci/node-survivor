@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Health pickup (Senzu Bean) -->
+  <defs>
+    <radialGradient id="beanGradient" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#90EE90"/>
+      <stop offset="100%" stop-color="#228B22"/>
+    </radialGradient>
+    <radialGradient id="glowGradient" cx="50%" cy="50%" r="80%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Bean shape -->
+  <ellipse cx="50" cy="50" rx="20" ry="35" fill="url(#beanGradient)"/>
+
+  <!-- Bean indent -->
+  <path d="M35 30 Q50 35 65 30 Q60 50 50 50 Q40 50 35 30" fill="#1F5F1F"/>
+
+  <!-- Glow effect -->
+  <ellipse cx="50" cy="50" rx="25" ry="40" fill="url(#glowGradient)"/>
+
+  <!-- Healing cross -->
+  <rect x="47" y="35" width="6" height="30" fill="#ffffff" opacity="0.8"/>
+  <rect x="35" y="47" width="30" height="6" fill="#ffffff" opacity="0.8"/>
+</svg>

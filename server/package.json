@@ -1,0 +1,34 @@
+{
+  "name": "vampscript-multiplayer-server",
+  "version": "2.0.0",
+  "description": "Docker-based multiplayer server for VampScript game",
+  "main": "docker-server.js",
+  "scripts": {
+    "start": "node docker-server.js",
+    "start:legacy": "node server.js",
+    "dev": "node docker-server.js",
+    "start:gameroom": "node game-room.js",
+    "test:redis": "node test-redis.js",
+    "check:files": "node check-files.js",
+    "docker:build": "docker build -t vampscript-server .",
+    "docker:build:gameroom": "docker build -f Dockerfile.gameroom -t vampscript-gameroom .",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "docker:logs": "docker-compose logs -f",
+    "docker:clean": "docker system prune -f && docker volume prune -f"
+  },
+  "dependencies": {
+    "ws": "^8.14.2",
+    "uuid": "^9.0.1",
+    "dockerode": "^4.0.2",
+    "redis": "^4.6.13"
+  },
+  "keywords": [
+    "websocket",
+    "multiplayer",
+    "game",
+    "vampscript"
+  ],
+  "author": "VampScript Team",
+  "license": "MIT"
+}

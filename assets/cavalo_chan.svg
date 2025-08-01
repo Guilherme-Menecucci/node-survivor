@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="64" height="64" xmlns="http://www.w3.org/2000/svg">
+  <!-- Cavalo-chan (Horse Girl) - Fast Enemy -->
+  <defs>
+    <radialGradient id="horseGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#DEB887;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8B4513;stop-opacity:1" />
+    </radialGradient>
+    <linearGradient id="maneGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#654321;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8B4513;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Main body -->
+  <ellipse cx="32" cy="38" rx="18" ry="15" fill="url(#horseGradient)" stroke="#8B4513" stroke-width="2"/>
+
+  <!-- Head -->
+  <ellipse cx="32" cy="22" rx="12" ry="8" fill="#DEB887" stroke="#8B4513" stroke-width="1.5"/>
+
+  <!-- Muzzle -->
+  <ellipse cx="32" cy="28" rx="8" ry="5" fill="#CD853F"/>
+
+  <!-- Eyes -->
+  <circle cx="28" cy="20" r="3" fill="#000"/>
+  <circle cx="36" cy="20" r="3" fill="#000"/>
+  <circle cx="28" cy="19" r="1" fill="#FFFFFF"/>
+  <circle cx="36" cy="19" r="1" fill="#FFFFFF"/>
+
+  <!-- Nostrils -->
+  <ellipse cx="30" cy="30" rx="1" ry="2" fill="#8B4513"/>
+  <ellipse cx="34" cy="30" rx="1" ry="2" fill="#8B4513"/>
+
+  <!-- Mane (flowing hair) -->
+  <path d="M20 15 Q15 20 22 25 Q18 30 25 28 Q20 35 28 32" stroke="url(#maneGradient)" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M44 15 Q49 20 42 25 Q46 30 39 28 Q44 35 36 32" stroke="url(#maneGradient)" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M25 10 Q32 5 39 10 Q35 8 32 12 Q29 8 25 10" fill="url(#maneGradient)"/>
+
+  <!-- Racing outfit details -->
+  <rect x="28" y="35" width="8" height="10" fill="#FF0000" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="32" cy="40" r="2" fill="#FFFFFF"/>
+  <text x="32" y="42" text-anchor="middle" font-family="Arial" font-size="6" fill="#000">1</text>
+
+  <!-- Arms -->
+  <ellipse cx="20" cy="36" rx="5" ry="10" fill="#DEB887" stroke="#8B4513"/>
+  <ellipse cx="44" cy="36" rx="5" ry="10" fill="#DEB887" stroke="#8B4513"/>
+
+  <!-- Ears -->
+  <ellipse cx="28" cy="15" rx="3" ry="5" fill="#DEB887" stroke="#8B4513" transform="rotate(-20 28 15)"/>
+  <ellipse cx="36" cy="15" rx="3" ry="5" fill="#DEB887" stroke="#8B4513" transform="rotate(20 36 15)"/>
+
+  <!-- Speed lines -->
+  <path d="M5 30 L15 30" stroke="#FFD700" stroke-width="2" opacity="0.7"/>
+  <path d="M3 35 L13 35" stroke="#FFD700" stroke-width="2" opacity="0.7"/>
+  <path d="M7 40 L17 40" stroke="#FFD700" stroke-width="2" opacity="0.7"/>
+
+  <!-- Text label -->
+  <text x="32" y="58" text-anchor="middle" font-family="Arial" font-size="7" fill="#8B4513">Cavalo-chan</text>
+</svg>
